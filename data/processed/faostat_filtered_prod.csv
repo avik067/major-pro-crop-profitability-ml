@@ -1,0 +1,1576 @@
+Area,Item,Element,Unit,Year,Value
+Argentina,Bananas,Area harvested,ha,2010,8176.0
+Argentina,Bananas,Yield,kg/ha,2010,20919.1
+Argentina,Bananas,Production,t,2010,171038.84
+Argentina,Maize (corn),Area harvested,ha,2010,2904035.0
+Argentina,Maize (corn),Yield,kg/ha,2010,7804.0
+Argentina,Maize (corn),Production,t,2010,22663095.0
+Argentina,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2010,24118.0
+Argentina,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2010,27523.3
+Argentina,"Onions and shallots, dry (excluding dehydrated)",Production,t,2010,663795.33
+Argentina,Potatoes,Area harvested,ha,2010,67896.0
+Argentina,Potatoes,Yield,kg/ha,2010,29620.3
+Argentina,Potatoes,Production,t,2010,2011097.39
+Argentina,Rice,Area harvested,ha,2010,215670.0
+Argentina,Rice,Yield,kg/ha,2010,5764.6
+Argentina,Rice,Production,t,2010,1243259.0
+Argentina,Tomatoes,Area harvested,ha,2010,16641.0
+Argentina,Tomatoes,Yield,kg/ha,2010,48396.4
+Argentina,Tomatoes,Production,t,2010,805344.1
+Argentina,Wheat,Area harvested,ha,2010,4531520.0
+Argentina,Wheat,Yield,kg/ha,2010,3503.4
+Argentina,Wheat,Production,t,2010,15875653.0
+Brazil,Bananas,Area harvested,ha,2010,487790.0
+Brazil,Bananas,Yield,kg/ha,2010,14287.5
+Brazil,Bananas,Production,t,2010,6969306.0
+Brazil,Maize (corn),Area harvested,ha,2010,12678875.0
+Brazil,Maize (corn),Yield,kg/ha,2010,4366.7
+Brazil,Maize (corn),Production,t,2010,55364271.0
+Brazil,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2010,70429.0
+Brazil,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2010,24894.7
+Brazil,"Onions and shallots, dry (excluding dehydrated)",Production,t,2010,1753311.0
+Brazil,Potatoes,Area harvested,ha,2010,137044.0
+Brazil,Potatoes,Yield,kg/ha,2010,25885.9
+Brazil,Potatoes,Production,t,2010,3547510.0
+Brazil,Rice,Area harvested,ha,2010,2722459.0
+Brazil,Rice,Yield,kg/ha,2010,4127.1
+Brazil,Rice,Production,t,2010,11235986.0
+Brazil,Tomatoes,Area harvested,ha,2010,67892.0
+Brazil,Tomatoes,Yield,kg/ha,2010,60490.9
+Brazil,Tomatoes,Production,t,2010,4106846.0
+Brazil,Wheat,Area harvested,ha,2010,2181567.0
+Brazil,Wheat,Yield,kg/ha,2010,2828.8
+Brazil,Wheat,Production,t,2010,6171250.0
+China,Bananas,Area harvested,ha,2010,370783.0
+China,Bananas,Yield,kg/ha,2010,26561.1
+China,Bananas,Production,t,2010,9848395.0
+China,Maize (corn),Area harvested,ha,2010,32517988.0
+China,Maize (corn),Yield,kg/ha,2010,5459.8
+China,Maize (corn),Production,t,2010,177540788.0
+China,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2010,980211.0
+China,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2010,22187.1
+China,"Onions and shallots, dry (excluding dehydrated)",Production,t,2010,21748059.0
+China,Potatoes,Area harvested,ha,2010,4888244.0
+China,Potatoes,Yield,kg/ha,2010,15668.6
+China,Potatoes,Production,t,2010,76592184.0
+China,Rice,Area harvested,ha,2010,30340762.0
+China,Rice,Yield,kg/ha,2010,6548.2
+China,Rice,Production,t,2010,198676711.0
+China,Tomatoes,Area harvested,ha,2010,951735.0
+China,Tomatoes,Yield,kg/ha,2010,49253.3
+China,Tomatoes,Production,t,2010,46876084.0
+China,Wheat,Area harvested,ha,2010,24257900.0
+China,Wheat,Yield,kg/ha,2010,4748.4
+China,Wheat,Production,t,2010,115186178.0
+India,Bananas,Area harvested,ha,2010,830000.0
+India,Bananas,Yield,kg/ha,2010,35879.5
+India,Bananas,Production,t,2010,29780000.0
+India,Maize (corn),Area harvested,ha,2010,8480267.0
+India,Maize (corn),Yield,kg/ha,2010,2483.8
+India,Maize (corn),Production,t,2010,21063550.6
+India,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2010,1064000.0
+India,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2010,14208.6
+India,"Onions and shallots, dry (excluding dehydrated)",Production,t,2010,15118000.0
+India,Potatoes,Area harvested,ha,2010,1835300.0
+India,Potatoes,Yield,kg/ha,2010,19929.9
+India,Potatoes,Production,t,2010,36577300.0
+India,Rice,Area harvested,ha,2010,42333987.0
+India,Rice,Yield,kg/ha,2010,3323.0
+India,Rice,Production,t,2010,140674810.06
+India,Tomatoes,Area harvested,ha,2010,634400.0
+India,Tomatoes,Yield,kg/ha,2010,19598.4
+India,Tomatoes,Production,t,2010,12433200.0
+India,Wheat,Area harvested,ha,2010,28457400.0
+India,Wheat,Yield,kg/ha,2010,2839.5
+India,Wheat,Production,t,2010,80803600.0
+United States of America,Bananas,Area harvested,ha,2010,445.0
+United States of America,Bananas,Yield,kg/ha,2010,18143.8
+United States of America,Bananas,Production,t,2010,8074.0
+United States of America,Maize (corn),Area harvested,ha,2010,32960380.0
+United States of America,Maize (corn),Yield,kg/ha,2010,9575.7
+United States of America,Maize (corn),Production,t,2010,315617920.0
+United States of America,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2010,60410.0
+United States of America,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2010,55262.0
+United States of America,"Onions and shallots, dry (excluding dehydrated)",Production,t,2010,3338380.0
+United States of America,Potatoes,Area harvested,ha,2010,408288.0
+United States of America,Potatoes,Yield,kg/ha,2010,44943.8
+United States of America,Potatoes,Production,t,2010,18350034.0
+United States of America,Rice,Area harvested,ha,2010,1462950.0
+United States of America,Rice,Yield,kg/ha,2010,7537.5
+United States of America,Rice,Production,t,2010,11027010.0
+United States of America,Tomatoes,Area harvested,ha,2010,158720.0
+United States of America,Tomatoes,Yield,kg/ha,2010,88539.6
+United States of America,Tomatoes,Production,t,2010,14053000.0
+United States of America,Wheat,Area harvested,ha,2010,19270930.0
+United States of America,Wheat,Yield,kg/ha,2010,3116.7
+United States of America,Wheat,Production,t,2010,60062408.0
+Argentina,Bananas,Area harvested,ha,2011,8353.0
+Argentina,Bananas,Yield,kg/ha,2011,20938.1
+Argentina,Bananas,Production,t,2011,174901.47
+Argentina,Maize (corn),Area harvested,ha,2011,3747838.0
+Argentina,Maize (corn),Yield,kg/ha,2011,6350.3
+Argentina,Maize (corn),Production,t,2011,23799830.0
+Argentina,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2011,24162.0
+Argentina,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2011,27347.7
+Argentina,"Onions and shallots, dry (excluding dehydrated)",Production,t,2011,660770.63
+Argentina,Potatoes,Area harvested,ha,2011,68923.0
+Argentina,Potatoes,Yield,kg/ha,2011,29864.9
+Argentina,Potatoes,Production,t,2011,2058375.56
+Argentina,Rice,Area harvested,ha,2011,257445.0
+Argentina,Rice,Yield,kg/ha,2011,6790.1
+Argentina,Rice,Production,t,2011,1748075.0
+Argentina,Tomatoes,Area harvested,ha,2011,16916.0
+Argentina,Tomatoes,Yield,kg/ha,2011,51974.7
+Argentina,Tomatoes,Production,t,2011,879227.29
+Argentina,Wheat,Area harvested,ha,2011,4496078.0
+Argentina,Wheat,Yield,kg/ha,2011,3225.1
+Argentina,Wheat,Production,t,2011,14500519.0
+Brazil,Bananas,Area harvested,ha,2011,503354.0
+Brazil,Bananas,Yield,kg/ha,2011,14561.3
+Brazil,Bananas,Production,t,2011,7329471.0
+Brazil,Maize (corn),Area harvested,ha,2011,13218892.0
+Brazil,Maize (corn),Yield,kg/ha,2011,4210.7
+Brazil,Maize (corn),Production,t,2011,55660235.0
+Brazil,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2011,63481.0
+Brazil,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2011,23996.4
+Brazil,"Onions and shallots, dry (excluding dehydrated)",Production,t,2011,1523316.0
+Brazil,Potatoes,Area harvested,ha,2011,149212.0
+Brazil,Potatoes,Yield,kg/ha,2011,26252.8
+Brazil,Potatoes,Production,t,2011,3917234.0
+Brazil,Rice,Area harvested,ha,2011,2752891.0
+Brazil,Rice,Yield,kg/ha,2011,4895.6
+Brazil,Rice,Production,t,2011,13476994.0
+Brazil,Tomatoes,Area harvested,ha,2011,71473.0
+Brazil,Tomatoes,Yield,kg/ha,2011,61794.7
+Brazil,Tomatoes,Production,t,2011,4416652.0
+Brazil,Wheat,Area harvested,ha,2011,2138916.0
+Brazil,Wheat,Yield,kg/ha,2011,2660.2
+Brazil,Wheat,Production,t,2011,5690043.0
+China,Bananas,Area harvested,ha,2011,399297.0
+China,Bananas,Yield,kg/ha,2011,26811.5
+China,Bananas,Production,t,2011,10705740.0
+China,Maize (corn),Area harvested,ha,2011,33559864.0
+China,Maize (corn),Yield,kg/ha,2011,5748.1
+China,Maize (corn),Production,t,2011,192904232.0
+China,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2011,1015239.0
+China,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2011,21733.6
+China,"Onions and shallots, dry (excluding dehydrated)",Production,t,2011,22064801.0
+China,Potatoes,Area harvested,ha,2011,5013723.0
+China,Potatoes,Yield,kg/ha,2011,16282.6
+China,Potatoes,Production,t,2011,81636345.0
+China,Rice,Area harvested,ha,2011,30592655.0
+China,Rice,Yield,kg/ha,2011,6686.2
+China,Rice,Production,t,2011,204548773.0
+China,Tomatoes,Area harvested,ha,2011,959737.0
+China,Tomatoes,Yield,kg/ha,2011,51392.4
+China,Tomatoes,Production,t,2011,49323221.0
+China,Wheat,Area harvested,ha,2011,24272245.0
+China,Wheat,Yield,kg/ha,2011,4837.4
+China,Wheat,Production,t,2011,117414034.0
+India,Bananas,Area harvested,ha,2011,796500.0
+India,Bananas,Yield,kg/ha,2011,35725.2
+India,Bananas,Production,t,2011,28455100.0
+India,Maize (corn),Area harvested,ha,2011,8652320.0
+India,Maize (corn),Yield,kg/ha,2011,2493.5
+India,Maize (corn),Production,t,2011,21574657.4
+India,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2011,1087230.0
+India,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2011,16106.2
+India,"Onions and shallots, dry (excluding dehydrated)",Production,t,2011,17511090.0
+India,Potatoes,Area harvested,ha,2011,1863200.0
+India,Potatoes,Yield,kg/ha,2011,22724.0
+India,Potatoes,Production,t,2011,42339400.0
+India,Rice,Area harvested,ha,2011,44967537.0
+India,Rice,Yield,kg/ha,2011,3606.0
+India,Rice,Production,t,2011,162151286.59
+India,Tomatoes,Area harvested,ha,2011,865000.0
+India,Tomatoes,Yield,kg/ha,2011,19105.2
+India,Tomatoes,Production,t,2011,16526000.0
+India,Wheat,Area harvested,ha,2011,29068600.0
+India,Wheat,Yield,kg/ha,2011,2988.6
+India,Wheat,Production,t,2011,86874000.0
+United States of America,Bananas,Area harvested,ha,2011,405.0
+United States of America,Bananas,Yield,kg/ha,2011,19488.9
+United States of America,Bananas,Production,t,2011,7893.0
+United States of America,Maize (corn),Area harvested,ha,2011,33944990.0
+United States of America,Maize (corn),Yield,kg/ha,2011,9214.6
+United States of America,Maize (corn),Production,t,2011,312788890.0
+United States of America,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2011,59740.0
+United States of America,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2011,56260.0
+United States of America,"Onions and shallots, dry (excluding dehydrated)",Production,t,2011,3360970.0
+United States of America,Potatoes,Area harvested,ha,2011,436454.0
+United States of America,Potatoes,Yield,kg/ha,2011,44692.3
+United States of America,Potatoes,Production,t,2011,19506150.0
+United States of America,Rice,Area harvested,ha,2011,1059070.0
+United States of America,Rice,Yield,kg/ha,2011,7920.9
+United States of America,Rice,Production,t,2011,8388780.0
+United States of America,Tomatoes,Area harvested,ha,2011,148850.0
+United States of America,Tomatoes,Yield,kg/ha,2011,92453.5
+United States of America,Tomatoes,Production,t,2011,13761700.0
+United States of America,Wheat,Area harvested,ha,2011,18496174.0
+United States of America,Wheat,Yield,kg/ha,2011,2942.2
+United States of America,Wheat,Production,t,2011,54418808.0
+Argentina,Bananas,Area harvested,ha,2012,8360.0
+Argentina,Bananas,Yield,kg/ha,2012,20957.0
+Argentina,Bananas,Production,t,2012,175203.3
+Argentina,Maize (corn),Area harvested,ha,2012,3696300.0
+Argentina,Maize (corn),Yield,kg/ha,2012,5734.6
+Argentina,Maize (corn),Production,t,2012,21196637.0
+Argentina,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2012,24464.0
+Argentina,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2012,27174.9
+Argentina,"Onions and shallots, dry (excluding dehydrated)",Production,t,2012,664796.57
+Argentina,Potatoes,Area harvested,ha,2012,70710.0
+Argentina,Potatoes,Yield,kg/ha,2012,30396.7
+Argentina,Potatoes,Production,t,2012,2149333.01
+Argentina,Rice,Area harvested,ha,2012,235372.0
+Argentina,Rice,Yield,kg/ha,2012,6661.7
+Argentina,Rice,Production,t,2012,1567971.0
+Argentina,Tomatoes,Area harvested,ha,2012,16880.0
+Argentina,Tomatoes,Yield,kg/ha,2012,53501.7
+Argentina,Tomatoes,Production,t,2012,903082.55
+Argentina,Wheat,Area harvested,ha,2012,3018403.0
+Argentina,Wheat,Yield,kg/ha,2012,2658.4
+Argentina,Wheat,Production,t,2012,8023996.0
+Brazil,Bananas,Area harvested,ha,2012,481116.0
+Brazil,Bananas,Yield,kg/ha,2012,14346.2
+Brazil,Bananas,Production,t,2012,6902184.0
+Brazil,Maize (corn),Area harvested,ha,2012,14198496.0
+Brazil,Maize (corn),Yield,kg/ha,2012,5005.7
+Brazil,Maize (corn),Production,t,2012,71072810.0
+Brazil,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2012,60931.0
+Brazil,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2012,24930.2
+Brazil,"Onions and shallots, dry (excluding dehydrated)",Production,t,2012,1519022.0
+Brazil,Potatoes,Area harvested,ha,2012,135970.0
+Brazil,Potatoes,Yield,kg/ha,2012,27445.7
+Brazil,Potatoes,Production,t,2012,3731798.0
+Brazil,Rice,Area harvested,ha,2012,2413288.0
+Brazil,Rice,Yield,kg/ha,2012,4786.0
+Brazil,Rice,Production,t,2012,11549881.0
+Brazil,Tomatoes,Area harvested,ha,2012,63859.0
+Brazil,Tomatoes,Yield,kg/ha,2012,60664.7
+Brazil,Tomatoes,Production,t,2012,3873985.0
+Brazil,Wheat,Area harvested,ha,2012,1912711.0
+Brazil,Wheat,Yield,kg/ha,2012,2310.0
+Brazil,Wheat,Production,t,2012,4418388.0
+China,Bananas,Area harvested,ha,2012,407647.0
+China,Bananas,Yield,kg/ha,2012,29077.3
+China,Bananas,Production,t,2012,11853265.0
+China,Maize (corn),Area harvested,ha,2012,35046465.0
+China,Maize (corn),Yield,kg/ha,2012,5869.9
+China,Maize (corn),Production,t,2012,205719284.0
+China,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2012,1021242.0
+China,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2012,21782.3
+China,"Onions and shallots, dry (excluding dehydrated)",Production,t,2012,22244986.0
+China,Potatoes,Area harvested,ha,2012,5032657.0
+China,Potatoes,Yield,kg/ha,2012,16771.2
+China,Potatoes,Production,t,2012,84403933.0
+China,Rice,Area harvested,ha,2012,30736763.0
+China,Rice,Yield,kg/ha,2012,6774.7
+China,Rice,Production,t,2012,208232529.0
+China,Tomatoes,Area harvested,ha,2012,954012.0
+China,Tomatoes,Yield,kg/ha,2012,50490.6
+China,Tomatoes,Production,t,2012,48168616.0
+China,Wheat,Area harvested,ha,2012,24270311.0
+China,Wheat,Yield,kg/ha,2012,4986.8
+China,Wheat,Production,t,2012,121030059.0
+India,Bananas,Area harvested,ha,2012,776000.0
+India,Bananas,Yield,kg/ha,2012,34161.1
+India,Bananas,Production,t,2012,26509000.0
+India,Maize (corn),Area harvested,ha,2012,8615188.0
+India,Maize (corn),Yield,kg/ha,2012,2493.0
+India,Maize (corn),Production,t,2012,21477569.0
+India,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2012,1052000.0
+India,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2012,15981.9
+India,"Onions and shallots, dry (excluding dehydrated)",Production,t,2012,16813000.0
+India,Potatoes,Area harvested,ha,2012,1907000.0
+India,Potatoes,Yield,kg/ha,2012,21753.0
+India,Potatoes,Production,t,2012,41483000.0
+India,Rice,Area harvested,ha,2012,42797306.0
+India,Rice,Yield,kg/ha,2012,3677.4
+India,Rice,Production,t,2012,157382919.56
+India,Tomatoes,Area harvested,ha,2012,907000.0
+India,Tomatoes,Yield,kg/ha,2012,20565.6
+India,Tomatoes,Production,t,2012,18653000.0
+India,Wheat,Area harvested,ha,2012,29860000.0
+India,Wheat,Yield,kg/ha,2012,3177.5
+India,Wheat,Production,t,2012,94880000.0
+United States of America,Bananas,Area harvested,ha,2012,396.0
+United States of America,Bananas,Yield,kg/ha,2012,18184.5
+United States of America,Bananas,Production,t,2012,7201.96
+United States of America,Maize (corn),Area harvested,ha,2012,35355740.0
+United States of America,Maize (corn),Yield,kg/ha,2012,7727.0
+United States of America,Maize (corn),Production,t,2012,273192400.0
+United States of America,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2012,59440.0
+United States of America,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2012,54558.2
+United States of America,"Onions and shallots, dry (excluding dehydrated)",Production,t,2012,3242940.0
+United States of America,Potatoes,Area harvested,ha,2012,460735.0
+United States of America,Potatoes,Yield,kg/ha,2012,45776.2
+United States of America,Potatoes,Production,t,2012,21090685.0
+United States of America,Rice,Area harvested,ha,2012,1084160.0
+United States of America,Rice,Yield,kg/ha,2012,8365.1
+United States of America,Rice,Production,t,2012,9069080.0
+United States of America,Tomatoes,Area harvested,ha,2012,152690.0
+United States of America,Tomatoes,Yield,kg/ha,2012,94824.5
+United States of America,Tomatoes,Production,t,2012,14478750.0
+United States of America,Wheat,Area harvested,ha,2012,19797644.0
+United States of America,Wheat,Yield,kg/ha,2012,3115.4
+United States of America,Wheat,Production,t,2012,61677384.0
+Argentina,Bananas,Area harvested,ha,2013,8359.0
+Argentina,Bananas,Yield,kg/ha,2013,20976.0
+Argentina,Bananas,Production,t,2013,175334.11
+Argentina,Maize (corn),Area harvested,ha,2013,4863801.0
+Argentina,Maize (corn),Yield,kg/ha,2013,6603.7
+Argentina,Maize (corn),Production,t,2013,32119211.0
+Argentina,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2013,24642.0
+Argentina,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2013,27003.8
+Argentina,"Onions and shallots, dry (excluding dehydrated)",Production,t,2013,665439.14
+Argentina,Potatoes,Area harvested,ha,2013,71954.0
+Argentina,Potatoes,Yield,kg/ha,2013,30735.7
+Argentina,Potatoes,Production,t,2013,2211553.96
+Argentina,Rice,Area harvested,ha,2013,232700.0
+Argentina,Rice,Yield,kg/ha,2013,6718.7
+Argentina,Rice,Production,t,2013,1563450.0
+Argentina,Tomatoes,Area harvested,ha,2013,16825.0
+Argentina,Tomatoes,Yield,kg/ha,2013,55033.8
+Argentina,Tomatoes,Production,t,2013,925947.12
+Argentina,Wheat,Area harvested,ha,2013,3451785.0
+Argentina,Wheat,Yield,kg/ha,2013,2661.9
+Argentina,Wheat,Production,t,2013,9188339.0
+Brazil,Bananas,Area harvested,ha,2013,485075.0
+Brazil,Bananas,Yield,kg/ha,2013,14209.4
+Brazil,Bananas,Production,t,2013,6892622.0
+Brazil,Maize (corn),Area harvested,ha,2013,15279652.0
+Brazil,Maize (corn),Yield,kg/ha,2013,5253.6
+Brazil,Maize (corn),Production,t,2013,80273172.0
+Brazil,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2013,57402.0
+Brazil,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2013,26809.7
+Brazil,"Onions and shallots, dry (excluding dehydrated)",Production,t,2013,1538929.0
+Brazil,Potatoes,Area harvested,ha,2013,128056.0
+Brazil,Potatoes,Yield,kg/ha,2013,27751.7
+Brazil,Potatoes,Production,t,2013,3553772.0
+Brazil,Rice,Area harvested,ha,2013,2353152.0
+Brazil,Rice,Yield,kg/ha,2013,5007.1
+Brazil,Rice,Production,t,2013,11782549.0
+Brazil,Tomatoes,Area harvested,ha,2013,62687.0
+Brazil,Tomatoes,Yield,kg/ha,2013,66802.5
+Brazil,Tomatoes,Production,t,2013,4187646.0
+Brazil,Wheat,Area harvested,ha,2013,2087395.0
+Brazil,Wheat,Yield,kg/ha,2013,2749.1
+Brazil,Wheat,Production,t,2013,5738473.0
+China,Bananas,Area harvested,ha,2013,405042.0
+China,Bananas,Yield,kg/ha,2013,30531.4
+China,Bananas,Production,t,2013,12366492.0
+China,Maize (corn),Area harvested,ha,2013,36339411.0
+China,Maize (corn),Yield,kg/ha,2013,6016.1
+China,Maize (corn),Production,t,2013,218621905.0
+China,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2013,1026160.0
+China,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2013,21781.4
+China,"Onions and shallots, dry (excluding dehydrated)",Production,t,2013,22351234.0
+China,Potatoes,Area harvested,ha,2013,5027831.0
+China,Potatoes,Yield,kg/ha,2013,17091.0
+China,Potatoes,Production,t,2013,85930827.0
+China,Rice,Area harvested,ha,2013,30979865.0
+China,Rice,Yield,kg/ha,2013,6710.0
+China,Rice,Production,t,2013,207875104.0
+China,Tomatoes,Area harvested,ha,2013,985712.0
+China,Tomatoes,Yield,kg/ha,2013,51429.0
+China,Tomatoes,Production,t,2013,50694136.0
+China,Wheat,Area harvested,ha,2013,24119335.0
+China,Wheat,Yield,kg/ha,2013,5055.3
+China,Wheat,Production,t,2013,121930527.0
+India,Bananas,Area harvested,ha,2013,796000.0
+India,Bananas,Yield,kg/ha,2013,34642.0
+India,Bananas,Production,t,2013,27575000.0
+India,Maize (corn),Area harvested,ha,2013,8767898.0
+India,Maize (corn),Yield,kg/ha,2013,2645.9
+India,Maize (corn),Production,t,2013,23198940.44
+India,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2013,1217000.0
+India,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2013,15857.8
+India,"Onions and shallots, dry (excluding dehydrated)",Production,t,2013,19299000.0
+India,Potatoes,Area harvested,ha,2013,1992200.0
+India,Potatoes,Yield,kg/ha,2013,22760.6
+India,Potatoes,Production,t,2013,45343600.0
+India,Rice,Area harvested,ha,2013,43288849.0
+India,Rice,Yield,kg/ha,2013,3616.5
+India,Rice,Production,t,2013,156554654.9
+India,Tomatoes,Area harvested,ha,2013,880000.0
+India,Tomatoes,Yield,kg/ha,2013,20712.5
+India,Tomatoes,Production,t,2013,18227000.0
+India,Wheat,Area harvested,ha,2013,29650000.0
+India,Wheat,Yield,kg/ha,2013,3153.8
+India,Wheat,Production,t,2013,93510000.0
+United States of America,Bananas,Area harvested,ha,2013,364.0
+United States of America,Bananas,Yield,kg/ha,2013,18192.3
+United States of America,Bananas,Production,t,2013,6622.0
+United States of America,Maize (corn),Area harvested,ha,2013,35390550.0
+United States of America,Maize (corn),Yield,kg/ha,2013,9925.6
+United States of America,Maize (corn),Production,t,2013,351271870.0
+United States of America,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2013,58010.0
+United States of America,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2013,54462.2
+United States of America,"Onions and shallots, dry (excluding dehydrated)",Production,t,2013,3159350.0
+United States of America,Potatoes,Area harvested,ha,2013,425290.0
+United States of America,Potatoes,Yield,kg/ha,2013,46357.7
+United States of America,Potatoes,Production,t,2013,19715480.0
+United States of America,Rice,Area harvested,ha,2013,999180.0
+United States of America,Rice,Yield,kg/ha,2013,8623.2
+United States of America,Rice,Production,t,2013,8616120.0
+United States of America,Tomatoes,Area harvested,ha,2013,152410.0
+United States of America,Tomatoes,Yield,kg/ha,2013,90732.8
+United States of America,Tomatoes,Production,t,2013,13828580.0
+United States of America,Wheat,Area harvested,ha,2013,18345410.0
+United States of America,Wheat,Yield,kg/ha,2013,3167.3
+United States of America,Wheat,Production,t,2013,58104610.0
+Argentina,Bananas,Area harvested,ha,2014,8382.0
+Argentina,Bananas,Yield,kg/ha,2014,20984.0
+Argentina,Bananas,Production,t,2014,175890.64
+Argentina,Maize (corn),Area harvested,ha,2014,4836655.0
+Argentina,Maize (corn),Yield,kg/ha,2014,6840.9
+Argentina,Maize (corn),Production,t,2014,33087165.0
+Argentina,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2014,25300.0
+Argentina,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2014,26628.8
+Argentina,"Onions and shallots, dry (excluding dehydrated)",Production,t,2014,673701.47
+Argentina,Potatoes,Area harvested,ha,2014,72922.0
+Argentina,Potatoes,Yield,kg/ha,2014,31057.7
+Argentina,Potatoes,Production,t,2014,2264803.89
+Argentina,Rice,Area harvested,ha,2014,243200.0
+Argentina,Rice,Yield,kg/ha,2014,6504.2
+Argentina,Rice,Production,t,2014,1581810.0
+Argentina,Tomatoes,Area harvested,ha,2014,16775.0
+Argentina,Tomatoes,Yield,kg/ha,2014,56585.8
+Argentina,Tomatoes,Production,t,2014,949246.42
+Argentina,Wheat,Area harvested,ha,2014,4957300.0
+Argentina,Wheat,Yield,kg/ha,2014,2810.0
+Argentina,Wheat,Production,t,2014,13930078.0
+Brazil,Bananas,Area harvested,ha,2014,478765.0
+Brazil,Bananas,Yield,kg/ha,2014,14524.3
+Brazil,Bananas,Production,t,2014,6953747.0
+Brazil,Maize (corn),Area harvested,ha,2014,15432909.0
+Brazil,Maize (corn),Yield,kg/ha,2014,5176.1
+Brazil,Maize (corn),Production,t,2014,79881614.0
+Brazil,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2014,59190.0
+Brazil,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2014,27817.2
+Brazil,"Onions and shallots, dry (excluding dehydrated)",Production,t,2014,1646498.0
+Brazil,Potatoes,Area harvested,ha,2014,132058.0
+Brazil,Potatoes,Yield,kg/ha,2014,27941.0
+Brazil,Potatoes,Production,t,2014,3689836.0
+Brazil,Rice,Area harvested,ha,2014,2340878.0
+Brazil,Rice,Yield,kg/ha,2014,5201.3
+Brazil,Rice,Production,t,2014,12175602.0
+Brazil,Tomatoes,Area harvested,ha,2014,64363.0
+Brazil,Tomatoes,Yield,kg/ha,2014,66851.7
+Brazil,Tomatoes,Production,t,2014,4302777.0
+Brazil,Wheat,Area harvested,ha,2014,2834945.0
+Brazil,Wheat,Yield,kg/ha,2014,2208.8
+Brazil,Wheat,Production,t,2014,6261895.0
+China,Bananas,Area harvested,ha,2014,405291.0
+China,Bananas,Yield,kg/ha,2014,29834.9
+China,Bananas,Production,t,2014,12091800.0
+China,Maize (corn),Area harvested,ha,2014,37150395.0
+China,Maize (corn),Yield,kg/ha,2014,5809.1
+China,Maize (corn),Production,t,2014,215812100.0
+China,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2014,1034200.0
+China,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2014,21846.6
+China,"Onions and shallots, dry (excluding dehydrated)",Production,t,2014,22593776.63
+China,Potatoes,Area harvested,ha,2014,4912707.0
+China,Potatoes,Yield,kg/ha,2014,17141.6
+China,Potatoes,Production,t,2014,84211784.0
+China,Rice,Area harvested,ha,2014,31036151.0
+China,Rice,Yield,kg/ha,2014,6809.5
+China,Rice,Production,t,2014,211341310.0
+China,Tomatoes,Area harvested,ha,2014,1003388.0
+China,Tomatoes,Yield,kg/ha,2014,52434.5
+China,Tomatoes,Production,t,2014,52612141.57
+China,Wheat,Area harvested,ha,2014,24071629.0
+China,Wheat,Yield,kg/ha,2014,5243.3
+China,Wheat,Production,t,2014,126215211.0
+India,Bananas,Area harvested,ha,2014,802570.0
+India,Bananas,Yield,kg/ha,2014,37036.7
+India,Bananas,Production,t,2014,29724550.0
+India,Maize (corn),Area harvested,ha,2014,9319980.0
+India,Maize (corn),Yield,kg/ha,2014,2588.8
+India,Maize (corn),Production,t,2014,24127852.08
+India,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2014,1203570.0
+India,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2014,16120.1
+India,"Onions and shallots, dry (excluding dehydrated)",Production,t,2014,19401680.0
+India,Potatoes,Area harvested,ha,2014,2024000.0
+India,Potatoes,Yield,kg/ha,2014,22922.4
+India,Potatoes,Production,t,2014,46395000.0
+India,Rice,Area harvested,ha,2014,44515890.0
+India,Rice,Yield,kg/ha,2014,3590.0
+India,Rice,Production,t,2014,159810501.3
+India,Tomatoes,Area harvested,ha,2014,882030.0
+India,Tomatoes,Yield,kg/ha,2014,21241.8
+India,Tomatoes,Production,t,2014,18735910.0
+India,Wheat,Area harvested,ha,2014,30470000.0
+India,Wheat,Yield,kg/ha,2014,3145.7
+India,Wheat,Production,t,2014,95850000.0
+United States of America,Bananas,Area harvested,ha,2014,348.0
+United States of America,Bananas,Yield,kg/ha,2014,18770.1
+United States of America,Bananas,Production,t,2014,6532.0
+United States of America,Maize (corn),Area harvested,ha,2014,33644310.0
+United States of America,Maize (corn),Yield,kg/ha,2014,10732.6
+United States of America,Maize (corn),Production,t,2014,361091140.0
+United States of America,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2014,56600.0
+United States of America,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2014,55949.5
+United States of America,"Onions and shallots, dry (excluding dehydrated)",Production,t,2014,3166740.0
+United States of America,Potatoes,Area harvested,ha,2014,425370.0
+United States of America,Potatoes,Yield,kg/ha,2014,47150.7
+United States of America,Potatoes,Production,t,2014,20056500.0
+United States of America,Rice,Area harvested,ha,2014,1186960.0
+United States of America,Rice,Yield,kg/ha,2014,8491.9
+United States of America,Rice,Production,t,2014,10079500.0
+United States of America,Tomatoes,Area harvested,ha,2014,163380.0
+United States of America,Tomatoes,Yield,kg/ha,2014,97166.1
+United States of America,Tomatoes,Production,t,2014,15875000.0
+United States of America,Wheat,Area harvested,ha,2014,18771550.0
+United States of America,Wheat,Yield,kg/ha,2014,2937.8
+United States of America,Wheat,Production,t,2014,55147120.0
+Argentina,Bananas,Area harvested,ha,2015,8394.0
+Argentina,Bananas,Yield,kg/ha,2015,20977.0
+Argentina,Bananas,Production,t,2015,176076.16
+Argentina,Maize (corn),Area harvested,ha,2015,4626880.0
+Argentina,Maize (corn),Yield,kg/ha,2015,7309.0
+Argentina,Maize (corn),Production,t,2015,33817744.0
+Argentina,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2015,25490.0
+Argentina,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2015,26215.7
+Argentina,"Onions and shallots, dry (excluding dehydrated)",Production,t,2015,668251.68
+Argentina,Potatoes,Area harvested,ha,2015,74338.0
+Argentina,Potatoes,Yield,kg/ha,2015,31342.5
+Argentina,Potatoes,Production,t,2015,2329939.06
+Argentina,Rice,Area harvested,ha,2015,232590.0
+Argentina,Rice,Yield,kg/ha,2015,6698.9
+Argentina,Rice,Production,t,2015,1558100.0
+Argentina,Tomatoes,Area harvested,ha,2015,16751.0
+Argentina,Tomatoes,Yield,kg/ha,2015,58112.0
+Argentina,Tomatoes,Production,t,2015,973450.2
+Argentina,Wheat,Area harvested,ha,2015,3953102.0
+Argentina,Wheat,Yield,kg/ha,2015,2862.3
+Argentina,Wheat,Production,t,2015,11314952.0
+Brazil,Bananas,Area harvested,ha,2015,478169.0
+Brazil,Bananas,Yield,kg/ha,2015,14344.8
+Brazil,Bananas,Production,t,2015,6859227.0
+Brazil,Maize (corn),Area harvested,ha,2015,15407143.0
+Brazil,Maize (corn),Yield,kg/ha,2015,5535.3
+Brazil,Maize (corn),Production,t,2015,85283074.0
+Brazil,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2015,56677.0
+Brazil,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2015,25512.8
+Brazil,"Onions and shallots, dry (excluding dehydrated)",Production,t,2015,1445989.0
+Brazil,Potatoes,Area harvested,ha,2015,131931.0
+Brazil,Potatoes,Yield,kg/ha,2015,29315.9
+Brazil,Potatoes,Production,t,2015,3867681.0
+Brazil,Rice,Area harvested,ha,2015,2138397.0
+Brazil,Rice,Yield,kg/ha,2015,5752.5
+Brazil,Rice,Production,t,2015,12301201.0
+Brazil,Tomatoes,Area harvested,ha,2015,63572.0
+Brazil,Tomatoes,Yield,kg/ha,2015,65873.8
+Brazil,Tomatoes,Production,t,2015,4187729.0
+Brazil,Wheat,Area harvested,ha,2015,2472628.0
+Brazil,Wheat,Yield,kg/ha,2015,2227.8
+Brazil,Wheat,Production,t,2015,5508451.0
+China,Bananas,Area harvested,ha,2015,423193.0
+China,Bananas,Yield,kg/ha,2015,25759.1
+China,Bananas,Production,t,2015,10901066.0
+China,Maize (corn),Area harvested,ha,2015,44995748.0
+China,Maize (corn),Yield,kg/ha,2015,5892.9
+China,Maize (corn),Production,t,2015,265157307.0
+China,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2015,1069461.0
+China,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2015,21918.4
+China,"Onions and shallots, dry (excluding dehydrated)",Production,t,2015,23440868.3
+China,Potatoes,Area harvested,ha,2015,4788098.0
+China,Potatoes,Yield,kg/ha,2015,17312.3
+China,Potatoes,Production,t,2015,82893206.97
+China,Rice,Area harvested,ha,2015,31035861.0
+China,Rice,Yield,kg/ha,2015,6886.3
+China,Rice,Production,t,2015,213723732.0
+China,Tomatoes,Area harvested,ha,2015,1029609.0
+China,Tomatoes,Yield,kg/ha,2015,53991.7
+China,Tomatoes,Production,t,2015,55590329.38
+China,Wheat,Area harvested,ha,2015,24599116.0
+China,Wheat,Yield,kg/ha,2015,5392.3
+China,Wheat,Production,t,2015,132646335.0
+India,Bananas,Area harvested,ha,2015,822000.0
+India,Bananas,Yield,kg/ha,2015,35548.7
+India,Bananas,Production,t,2015,29221000.0
+India,Maize (corn),Area harvested,ha,2015,8801813.0
+India,Maize (corn),Yield,kg/ha,2015,2637.2
+India,Maize (corn),Production,t,2015,23212166.9
+India,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2015,1173000.0
+India,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2015,16135.5
+India,"Onions and shallots, dry (excluding dehydrated)",Production,t,2015,18927000.0
+India,Potatoes,Area harvested,ha,2015,2076000.0
+India,Potatoes,Yield,kg/ha,2015,23125.7
+India,Potatoes,Production,t,2015,48009000.0
+India,Rice,Area harvested,ha,2015,43938012.0
+India,Rice,Yield,kg/ha,2015,3601.8
+India,Rice,Production,t,2015,158254967.78
+India,Tomatoes,Area harvested,ha,2015,767000.0
+India,Tomatoes,Yield,kg/ha,2015,21362.5
+India,Tomatoes,Production,t,2015,16385000.0
+India,Wheat,Area harvested,ha,2015,31470000.0
+India,Wheat,Yield,kg/ha,2015,2749.6
+India,Wheat,Production,t,2015,86530000.0
+United States of America,Bananas,Area harvested,ha,2015,336.0
+United States of America,Bananas,Yield,kg/ha,2015,16199.4
+United States of America,Bananas,Production,t,2015,5443.0
+United States of America,Maize (corn),Area harvested,ha,2015,32678310.0
+United States of America,Maize (corn),Yield,kg/ha,2015,10572.3
+United States of America,Maize (corn),Production,t,2015,345486340.0
+United States of America,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2015,54070.0
+United States of America,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2015,63123.7
+United States of America,"Onions and shallots, dry (excluding dehydrated)",Production,t,2015,3413100.0
+United States of America,Potatoes,Area harvested,ha,2015,426710.0
+United States of America,Potatoes,Yield,kg/ha,2015,46900.0
+United States of America,Potatoes,Production,t,2015,20012720.0
+United States of America,Rice,Area harvested,ha,2015,1042080.0
+United States of America,Rice,Yield,kg/ha,2015,8372.2
+United States of America,Rice,Production,t,2015,8724530.0
+United States of America,Tomatoes,Area harvested,ha,2015,162980.0
+United States of America,Tomatoes,Yield,kg/ha,2015,89461.5
+United States of America,Tomatoes,Production,t,2015,14580440.0
+United States of America,Wheat,Area harvested,ha,2015,19058470.0
+United States of America,Wheat,Yield,kg/ha,2015,2929.9
+United States of America,Wheat,Production,t,2015,55839540.0
+Argentina,Bananas,Area harvested,ha,2016,8394.0
+Argentina,Bananas,Yield,kg/ha,2016,20995.4
+Argentina,Bananas,Production,t,2016,176237.08
+Argentina,Maize (corn),Area harvested,ha,2016,5346593.0
+Argentina,Maize (corn),Yield,kg/ha,2016,7442.7
+Argentina,Maize (corn),Production,t,2016,39792854.0
+Argentina,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2016,24000.0
+Argentina,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2016,25000.0
+Argentina,"Onions and shallots, dry (excluding dehydrated)",Production,t,2016,600000.0
+Argentina,Potatoes,Area harvested,ha,2016,75500.0
+Argentina,Potatoes,Yield,kg/ha,2016,32196.9
+Argentina,Potatoes,Production,t,2016,2430866.0
+Argentina,Rice,Area harvested,ha,2016,207740.0
+Argentina,Rice,Yield,kg/ha,2016,6763.2
+Argentina,Rice,Production,t,2016,1404980.0
+Argentina,Tomatoes,Area harvested,ha,2016,16752.0
+Argentina,Tomatoes,Yield,kg/ha,2016,59608.0
+Argentina,Tomatoes,Production,t,2016,998555.03
+Argentina,Wheat,Area harvested,ha,2016,5566385.0
+Argentina,Wheat,Yield,kg/ha,2016,3304.7
+Argentina,Wheat,Production,t,2016,18395106.0
+Brazil,Bananas,Area harvested,ha,2016,463771.0
+Brazil,Bananas,Yield,kg/ha,2016,14285.5
+Brazil,Bananas,Production,t,2016,6625211.0
+Brazil,Maize (corn),Area harvested,ha,2016,14970502.0
+Brazil,Maize (corn),Yield,kg/ha,2016,4287.7
+Brazil,Maize (corn),Production,t,2016,64188314.0
+Brazil,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2016,57349.0
+Brazil,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2016,28850.5
+Brazil,"Onions and shallots, dry (excluding dehydrated)",Production,t,2016,1654546.0
+Brazil,Potatoes,Area harvested,ha,2016,129842.0
+Brazil,Potatoes,Yield,kg/ha,2016,29662.2
+Brazil,Potatoes,Production,t,2016,3851396.0
+Brazil,Rice,Area harvested,ha,2016,1943938.0
+Brazil,Rice,Yield,kg/ha,2016,5464.3
+Brazil,Rice,Production,t,2016,10622189.0
+Brazil,Tomatoes,Area harvested,ha,2016,63995.0
+Brazil,Tomatoes,Yield,kg/ha,2016,65111.2
+Brazil,Tomatoes,Production,t,2016,4166789.0
+Brazil,Wheat,Area harvested,ha,2016,2166170.0
+Brazil,Wheat,Yield,kg/ha,2016,3155.1
+Brazil,Wheat,Production,t,2016,6834421.0
+China,Bananas,Area harvested,ha,2016,380523.0
+China,Bananas,Yield,kg/ha,2016,29426.7
+China,Bananas,Production,t,2016,11197559.0
+China,Maize (corn),Area harvested,ha,2016,44208341.0
+China,Maize (corn),Yield,kg/ha,2016,5966.7
+China,Maize (corn),Production,t,2016,263777750.0
+China,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2016,1084003.0
+China,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2016,21944.3
+China,"Onions and shallots, dry (excluding dehydrated)",Production,t,2016,23787698.38
+China,Potatoes,Area harvested,ha,2016,4805124.0
+China,Potatoes,Yield,kg/ha,2016,17686.6
+China,Potatoes,Production,t,2016,84986523.0
+China,Rice,Area harvested,ha,2016,31019837.0
+China,Rice,Yield,kg/ha,2016,6856.3
+China,Rice,Production,t,2016,212681776.0
+China,Tomatoes,Area harvested,ha,2016,1046813.0
+China,Tomatoes,Yield,kg/ha,2016,54863.8
+China,Tomatoes,Production,t,2016,57432108.96
+China,Wheat,Area harvested,ha,2016,24698345.0
+China,Wheat,Yield,kg/ha,2016,5396.1
+China,Wheat,Production,t,2016,133274638.0
+India,Bananas,Area harvested,ha,2016,841000.0
+India,Bananas,Yield,kg/ha,2016,34643.3
+India,Bananas,Production,t,2016,29135000.0
+India,Maize (corn),Area harvested,ha,2016,9467938.0
+India,Maize (corn),Yield,kg/ha,2016,2686.3
+India,Maize (corn),Production,t,2016,25433487.4
+India,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2016,1320000.0
+India,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2016,15856.8
+India,"Onions and shallots, dry (excluding dehydrated)",Production,t,2016,20931000.0
+India,Potatoes,Area harvested,ha,2016,2117000.0
+India,Potatoes,Yield,kg/ha,2016,20508.7
+India,Potatoes,Production,t,2016,43417000.0
+India,Rice,Area harvested,ha,2016,43688499.0
+India,Rice,Yield,kg/ha,2016,3752.6
+India,Rice,Production,t,2016,163947351.09
+India,Tomatoes,Area harvested,ha,2016,774000.0
+India,Tomatoes,Yield,kg/ha,2016,24201.6
+India,Tomatoes,Production,t,2016,18732000.0
+India,Wheat,Area harvested,ha,2016,30420000.0
+India,Wheat,Yield,kg/ha,2016,3033.9
+India,Wheat,Production,t,2016,92290000.0
+United States of America,Bananas,Area harvested,ha,2016,294.0
+United States of America,Bananas,Yield,kg/ha,2016,11520.4
+United States of America,Bananas,Production,t,2016,3387.0
+United States of America,Maize (corn),Area harvested,ha,2016,35106050.0
+United States of America,Maize (corn),Yield,kg/ha,2016,11743.3
+United States of America,Maize (corn),Production,t,2016,412262180.0
+United States of America,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2016,59850.0
+United States of America,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2016,63503.3
+United States of America,"Onions and shallots, dry (excluding dehydrated)",Production,t,2016,3800670.0
+United States of America,Potatoes,Area harvested,ha,2016,419943.0
+United States of America,Potatoes,Yield,kg/ha,2016,48640.8
+United States of America,Potatoes,Production,t,2016,20426359.0
+United States of America,Rice,Area harvested,ha,2016,1253320.0
+United States of America,Rice,Yield,kg/ha,2016,8112.1
+United States of America,Rice,Production,t,2016,10167050.0
+United States of America,Tomatoes,Area harvested,ha,2016,141289.0
+United States of America,Tomatoes,Yield,kg/ha,2016,91139.8
+United States of America,Tomatoes,Production,t,2016,12877049.0
+United States of America,Wheat,Area harvested,ha,2016,17744851.0
+United States of America,Wheat,Yield,kg/ha,2016,3540.8
+United States of America,Wheat,Production,t,2016,62831507.0
+Argentina,Bananas,Area harvested,ha,2017,8395.0
+Argentina,Bananas,Yield,kg/ha,2017,21013.8
+Argentina,Bananas,Production,t,2017,176409.63
+Argentina,Maize (corn),Area harvested,ha,2017,6530673.0
+Argentina,Maize (corn),Yield,kg/ha,2017,7575.9
+Argentina,Maize (corn),Production,t,2017,49475895.0
+Argentina,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2017,23614.0
+Argentina,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2017,28178.1
+Argentina,"Onions and shallots, dry (excluding dehydrated)",Production,t,2017,665408.0
+Argentina,Potatoes,Area harvested,ha,2017,74845.0
+Argentina,Potatoes,Yield,kg/ha,2017,32858.6
+Argentina,Potatoes,Production,t,2017,2459310.23
+Argentina,Rice,Area harvested,ha,2017,204100.0
+Argentina,Rice,Yield,kg/ha,2017,6508.3
+Argentina,Rice,Production,t,2017,1328340.0
+Argentina,Tomatoes,Area harvested,ha,2017,16845.0
+Argentina,Tomatoes,Yield,kg/ha,2017,61078.2
+Argentina,Tomatoes,Production,t,2017,1028879.65
+Argentina,Wheat,Area harvested,ha,2017,5822173.0
+Argentina,Wheat,Yield,kg/ha,2017,3180.6
+Argentina,Wheat,Production,t,2017,18518045.0
+Brazil,Bananas,Area harvested,ha,2017,461365.0
+Brazil,Bananas,Yield,kg/ha,2017,14272.8
+Brazil,Bananas,Production,t,2017,6584967.0
+Brazil,Maize (corn),Area harvested,ha,2017,17427206.0
+Brazil,Maize (corn),Yield,kg/ha,2017,5618.3
+Brazil,Maize (corn),Production,t,2017,97910658.0
+Brazil,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2017,51682.0
+Brazil,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2017,31254.9
+Brazil,"Onions and shallots, dry (excluding dehydrated)",Production,t,2017,1615316.0
+Brazil,Potatoes,Area harvested,ha,2017,118130.0
+Brazil,Potatoes,Yield,kg/ha,2017,30941.1
+Brazil,Potatoes,Production,t,2017,3655069.0
+Brazil,Rice,Area harvested,ha,2017,2006202.0
+Brazil,Rice,Yield,kg/ha,2017,6213.1
+Brazil,Rice,Production,t,2017,12464766.0
+Brazil,Tomatoes,Area harvested,ha,2017,61403.0
+Brazil,Tomatoes,Yield,kg/ha,2017,68814.5
+Brazil,Tomatoes,Production,t,2017,4225414.0
+Brazil,Wheat,Area harvested,ha,2017,1905617.0
+Brazil,Wheat,Yield,kg/ha,2017,2279.0
+Brazil,Wheat,Production,t,2017,4342812.0
+China,Bananas,Area harvested,ha,2017,366834.0
+China,Bananas,Yield,kg/ha,2017,31419.7
+China,Bananas,Production,t,2017,11525817.0
+China,Maize (corn),Area harvested,ha,2017,42429378.0
+China,Maize (corn),Yield,kg/ha,2017,6110.3
+China,Maize (corn),Production,t,2017,259256299.0
+China,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2017,1093549.0
+China,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2017,21974.2
+China,"Onions and shallots, dry (excluding dehydrated)",Production,t,2017,24029822.38
+China,Potatoes,Area harvested,ha,2017,4862361.0
+China,Potatoes,Yield,kg/ha,2017,18208.5
+China,Potatoes,Production,t,2017,88536429.0
+China,Rice,Area harvested,ha,2017,31021867.0
+China,Rice,Yield,kg/ha,2017,6912.2
+China,Rice,Production,t,2017,214429949.0
+China,Tomatoes,Area harvested,ha,2017,1062508.0
+China,Tomatoes,Yield,kg/ha,2017,55736.2
+China,Tomatoes,Production,t,2017,59220125.87
+China,Wheat,Area harvested,ha,2017,24480542.0
+China,Wheat,Yield,kg/ha,2017,5483.8
+China,Wheat,Production,t,2017,134246679.0
+India,Bananas,Area harvested,ha,2017,860000.0
+India,Bananas,Yield,kg/ha,2017,35438.4
+India,Bananas,Production,t,2017,30477000.0
+India,Maize (corn),Area harvested,ha,2017,9225196.0
+India,Maize (corn),Yield,kg/ha,2017,2937.5
+India,Maize (corn),Production,t,2017,27099085.11
+India,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2017,1306000.0
+India,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2017,17172.3
+India,"Onions and shallots, dry (excluding dehydrated)",Production,t,2017,22427000.0
+India,Potatoes,Area harvested,ha,2017,2179000.0
+India,Potatoes,Yield,kg/ha,2017,22306.1
+India,Potatoes,Production,t,2017,48605000.0
+India,Rice,Area harvested,ha,2017,43496848.0
+India,Rice,Yield,kg/ha,2017,3811.7
+India,Rice,Production,t,2017,165796205.79
+India,Tomatoes,Area harvested,ha,2017,797000.0
+India,Tomatoes,Yield,kg/ha,2017,25982.4
+India,Tomatoes,Production,t,2017,20708000.0
+India,Wheat,Area harvested,ha,2017,30785230.0
+India,Wheat,Yield,kg/ha,2017,3199.9
+India,Wheat,Production,t,2017,98510220.0
+United States of America,Bananas,Area harvested,ha,2017,380.0
+United States of America,Bananas,Yield,kg/ha,2017,7947.4
+United States of America,Bananas,Production,t,2017,3020.0
+United States of America,Maize (corn),Area harvested,ha,2017,33481220.0
+United States of America,Maize (corn),Yield,kg/ha,2017,11083.7
+United States of America,Maize (corn),Production,t,2017,371096030.0
+United States of America,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2017,61310.0
+United States of America,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2017,60954.2
+United States of America,"Onions and shallots, dry (excluding dehydrated)",Production,t,2017,3737100.0
+United States of America,Potatoes,Area harvested,ha,2017,422690.0
+United States of America,Potatoes,Yield,kg/ha,2017,48388.7
+United States of America,Potatoes,Production,t,2017,20453430.0
+United States of America,Rice,Area harvested,ha,2017,960730.0
+United States of America,Rice,Yield,kg/ha,2017,8414.7
+United States of America,Rice,Production,t,2017,8084290.0
+United States of America,Tomatoes,Area harvested,ha,2017,125650.0
+United States of America,Tomatoes,Yield,kg/ha,2017,88648.0
+United States of America,Tomatoes,Production,t,2017,11138620.0
+United States of America,Wheat,Area harvested,ha,2017,15198130.0
+United States of America,Wheat,Yield,kg/ha,2017,3117.5
+United States of America,Wheat,Production,t,2017,47379810.0
+Argentina,Bananas,Area harvested,ha,2018,8403.0
+Argentina,Bananas,Yield,kg/ha,2018,21008.1
+Argentina,Bananas,Production,t,2018,176530.16
+Argentina,Maize (corn),Area harvested,ha,2018,7138620.0
+Argentina,Maize (corn),Yield,kg/ha,2018,6088.3
+Argentina,Maize (corn),Production,t,2018,43462323.0
+Argentina,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2018,22340.0
+Argentina,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2018,30687.1
+Argentina,"Onions and shallots, dry (excluding dehydrated)",Production,t,2018,685541.17
+Argentina,Potatoes,Area harvested,ha,2018,74231.0
+Argentina,Potatoes,Yield,kg/ha,2018,33460.0
+Argentina,Potatoes,Production,t,2018,2483769.25
+Argentina,Rice,Area harvested,ha,2018,198170.0
+Argentina,Rice,Yield,kg/ha,2018,6903.0
+Argentina,Rice,Production,t,2018,1367968.0
+Argentina,Tomatoes,Area harvested,ha,2018,17224.0
+Argentina,Tomatoes,Yield,kg/ha,2018,64040.6
+Argentina,Tomatoes,Production,t,2018,1103042.86
+Argentina,Wheat,Area harvested,ha,2018,6050953.0
+Argentina,Wheat,Yield,kg/ha,2018,3216.0
+Argentina,Wheat,Production,t,2018,19459727.0
+Brazil,Bananas,Area harvested,ha,2018,458054.0
+Brazil,Bananas,Yield,kg/ha,2018,14678.6
+Brazil,Bananas,Production,t,2018,6723590.0
+Brazil,Maize (corn),Area harvested,ha,2018,16126368.0
+Brazil,Maize (corn),Yield,kg/ha,2018,5107.6
+Brazil,Maize (corn),Production,t,2018,82366531.0
+Brazil,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2018,47644.0
+Brazil,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2018,32327.1
+Brazil,"Onions and shallots, dry (excluding dehydrated)",Production,t,2018,1540191.0
+Brazil,Potatoes,Area harvested,ha,2018,119609.0
+Brazil,Potatoes,Yield,kg/ha,2018,31176.2
+Brazil,Potatoes,Production,t,2018,3728953.0
+Brazil,Rice,Area harvested,ha,2018,1872155.0
+Brazil,Rice,Yield,kg/ha,2018,6307.4
+Brazil,Rice,Production,t,2018,11808412.0
+Brazil,Tomatoes,Area harvested,ha,2018,57388.0
+Brazil,Tomatoes,Yield,kg/ha,2018,71913.8
+Brazil,Tomatoes,Production,t,2018,4126988.0
+Brazil,Wheat,Area harvested,ha,2018,2080204.0
+Brazil,Wheat,Yield,kg/ha,2018,2629.2
+Brazil,Wheat,Production,t,2018,5469236.0
+China,Bananas,Area harvested,ha,2018,347348.0
+China,Bananas,Yield,kg/ha,2018,33332.4
+China,Bananas,Production,t,2018,11577938.0
+China,Maize (corn),Area harvested,ha,2018,42158995.0
+China,Maize (corn),Yield,kg/ha,2018,6104.2
+China,Maize (corn),Production,t,2018,257348659.0
+China,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2018,1098233.0
+China,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2018,22013.3
+China,"Onions and shallots, dry (excluding dehydrated)",Production,t,2018,24175726.17
+China,Potatoes,Area harvested,ha,2018,4760724.0
+China,Potatoes,Yield,kg/ha,2018,18972.2
+China,Potatoes,Production,t,2018,90321442.0
+China,Rice,Area harvested,ha,2018,30460956.0
+China,Rice,Yield,kg/ha,2018,7028.0
+China,Rice,Production,t,2018,214078796.0
+China,Tomatoes,Area harvested,ha,2018,1075757.0
+China,Tomatoes,Yield,kg/ha,2018,56729.8
+China,Tomatoes,Production,t,2018,61027454.81
+China,Wheat,Area harvested,ha,2018,24268721.0
+China,Wheat,Yield,kg/ha,2018,5416.3
+China,Wheat,Production,t,2018,131446596.0
+India,Bananas,Area harvested,ha,2018,884000.0
+India,Bananas,Yield,kg/ha,2018,34850.7
+India,Bananas,Production,t,2018,30808000.0
+India,Maize (corn),Area harvested,ha,2018,9276951.0
+India,Maize (corn),Yield,kg/ha,2018,3023.4
+India,Maize (corn),Production,t,2018,28048097.7
+India,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2018,1285000.0
+India,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2018,18102.7
+India,"Onions and shallots, dry (excluding dehydrated)",Production,t,2018,23262000.0
+India,Potatoes,Area harvested,ha,2018,2142000.0
+India,Potatoes,Yield,kg/ha,2018,23954.2
+India,Potatoes,Production,t,2018,51310000.0
+India,Rice,Area harvested,ha,2018,44389153.0
+India,Rice,Yield,kg/ha,2018,3976.1
+India,Rice,Production,t,2018,176493653.91
+India,Tomatoes,Area harvested,ha,2018,789000.0
+India,Tomatoes,Yield,kg/ha,2018,25043.1
+India,Tomatoes,Production,t,2018,19759000.0
+India,Wheat,Area harvested,ha,2018,29650590.0
+India,Wheat,Yield,kg/ha,2018,3368.2
+India,Wheat,Production,t,2018,99869520.0
+United States of America,Bananas,Area harvested,ha,2018,337.0
+United States of America,Bananas,Yield,kg/ha,2018,11732.7
+United States of America,Bananas,Production,t,2018,3950.0
+United States of America,Maize (corn),Area harvested,ha,2018,32891580.0
+United States of America,Maize (corn),Yield,kg/ha,2018,11074.6
+United States of America,Maize (corn),Production,t,2018,364262150.0
+United States of America,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2018,52690.0
+United States of America,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2018,62334.8
+United States of America,"Onions and shallots, dry (excluding dehydrated)",Production,t,2018,3284420.0
+United States of America,Potatoes,Area harvested,ha,2018,410670.0
+United States of America,Potatoes,Yield,kg/ha,2018,49727.4
+United States of America,Potatoes,Production,t,2018,20421560.0
+United States of America,Rice,Area harvested,ha,2018,1177650.0
+United States of America,Rice,Yield,kg/ha,2018,8621.3
+United States of America,Rice,Production,t,2018,10152890.0
+United States of America,Tomatoes,Area harvested,ha,2018,130270.0
+United States of America,Tomatoes,Yield,kg/ha,2018,96822.7
+United States of America,Tomatoes,Production,t,2018,12613090.0
+United States of America,Wheat,Area harvested,ha,2018,16030580.0
+United States of America,Wheat,Yield,kg/ha,2018,3200.5
+United States of America,Wheat,Production,t,2018,51305540.0
+Argentina,Bananas,Area harvested,ha,2019,8405.0
+Argentina,Bananas,Yield,kg/ha,2019,21011.3
+Argentina,Bananas,Production,t,2019,176605.24
+Argentina,Maize (corn),Area harvested,ha,2019,7232761.0
+Argentina,Maize (corn),Yield,kg/ha,2019,7861.5
+Argentina,Maize (corn),Production,t,2019,56860704.0
+Argentina,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2019,20884.0
+Argentina,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2019,32256.7
+Argentina,"Onions and shallots, dry (excluding dehydrated)",Production,t,2019,673662.34
+Argentina,Potatoes,Area harvested,ha,2019,76171.0
+Argentina,Potatoes,Yield,kg/ha,2019,34133.6
+Argentina,Potatoes,Production,t,2019,2600000.0
+Argentina,Rice,Area harvested,ha,2019,183285.0
+Argentina,Rice,Yield,kg/ha,2019,6491.9
+Argentina,Rice,Production,t,2019,1189866.0
+Argentina,Tomatoes,Area harvested,ha,2019,17312.0
+Argentina,Tomatoes,Yield,kg/ha,2019,67121.1
+Argentina,Tomatoes,Production,t,2019,1162000.0
+Argentina,Wheat,Area harvested,ha,2019,6729838.0
+Argentina,Wheat,Yield,kg/ha,2019,2938.7
+Argentina,Wheat,Production,t,2019,19776942.0
+Brazil,Bananas,Area harvested,ha,2019,462026.0
+Brazil,Bananas,Yield,kg/ha,2019,14786.8
+Brazil,Bananas,Production,t,2019,6831874.0
+Brazil,Maize (corn),Area harvested,ha,2019,17515920.0
+Brazil,Maize (corn),Yield,kg/ha,2019,5773.4
+Brazil,Maize (corn),Production,t,2019,101126409.0
+Brazil,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2019,48134.0
+Brazil,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2019,32423.1
+Brazil,"Onions and shallots, dry (excluding dehydrated)",Production,t,2019,1560655.0
+Brazil,Potatoes,Area harvested,ha,2019,116846.0
+Brazil,Potatoes,Yield,kg/ha,2019,31766.1
+Brazil,Potatoes,Production,t,2019,3711744.0
+Brazil,Rice,Area harvested,ha,2019,1710063.0
+Brazil,Rice,Yield,kg/ha,2019,6063.3
+Brazil,Rice,Production,t,2019,10368639.0
+Brazil,Tomatoes,Area harvested,ha,2019,54591.0
+Brazil,Tomatoes,Yield,kg/ha,2019,71825.0
+Brazil,Tomatoes,Production,t,2019,3920997.0
+Brazil,Wheat,Area harvested,ha,2019,2103578.0
+Brazil,Wheat,Yield,kg/ha,2019,2657.8
+Brazil,Wheat,Production,t,2019,5590815.0
+China,Bananas,Area harvested,ha,2019,345224.0
+China,Bananas,Yield,kg/ha,2019,34755.2
+China,Bananas,Production,t,2019,11998329.0
+China,Maize (corn),Area harvested,ha,2019,41309740.0
+China,Maize (corn),Yield,kg/ha,2019,6317.1
+China,Maize (corn),Production,t,2019,260957662.0
+China,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2019,1100862.0
+China,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2019,22025.5
+China,"Onions and shallots, dry (excluding dehydrated)",Production,t,2019,24246984.08
+China,Potatoes,Area harvested,ha,2019,4038885.0
+China,Potatoes,Yield,kg/ha,2019,22175.0
+China,Potatoes,Production,t,2019,89562447.0
+China,Rice,Area harvested,ha,2019,29960066.0
+China,Rice,Yield,kg/ha,2019,7056.2
+China,Rice,Production,t,2019,211405211.0
+China,Tomatoes,Area harvested,ha,2019,1091090.0
+China,Tomatoes,Yield,kg/ha,2019,57716.9
+China,Tomatoes,Production,t,2019,62974341.59
+China,Wheat,Area harvested,ha,2019,23732560.0
+China,Wheat,Yield,kg/ha,2019,5629.4
+China,Wheat,Production,t,2019,133601131.0
+India,Bananas,Area harvested,ha,2019,866000.0
+India,Bananas,Yield,kg/ha,2019,35173.2
+India,Bananas,Production,t,2019,30460000.0
+India,Maize (corn),Area harvested,ha,2019,9249478.0
+India,Maize (corn),Yield,kg/ha,2019,2998.1
+India,Maize (corn),Production,t,2019,27730830.78
+India,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2019,1220000.0
+India,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2019,18704.1
+India,"Onions and shallots, dry (excluding dehydrated)",Production,t,2019,22819000.0
+India,Potatoes,Area harvested,ha,2019,2173000.0
+India,Potatoes,Yield,kg/ha,2019,23097.1
+India,Potatoes,Production,t,2019,50190000.0
+India,Rice,Area harvested,ha,2019,43205052.0
+India,Rice,Yield,kg/ha,2019,4052.1
+India,Rice,Production,t,2019,175071504.27
+India,Tomatoes,Area harvested,ha,2019,781000.0
+India,Tomatoes,Yield,kg/ha,2019,24336.7
+India,Tomatoes,Production,t,2019,19007000.0
+India,Wheat,Area harvested,ha,2019,29318780.0
+India,Wheat,Yield,kg/ha,2019,3533.4
+India,Wheat,Production,t,2019,103596230.0
+United States of America,Bananas,Area harvested,ha,2019,348.0
+United States of America,Bananas,Yield,kg/ha,2019,9907.2
+United States of America,Bananas,Production,t,2019,3452.33
+United States of America,Maize (corn),Area harvested,ha,2019,32916270.0
+United States of America,Maize (corn),Yield,kg/ha,2019,10510.4
+United States of America,Maize (corn),Production,t,2019,345962110.0
+United States of America,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2019,52366.0
+United States of America,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2019,60540.2
+United States of America,"Onions and shallots, dry (excluding dehydrated)",Production,t,2019,3170271.0
+United States of America,Potatoes,Area harvested,ha,2019,379320.0
+United States of America,Potatoes,Yield,kg/ha,2019,50752.2
+United States of America,Potatoes,Production,t,2019,19251320.0
+United States of America,Rice,Area harvested,ha,2019,1002420.0
+United States of America,Rice,Yield,kg/ha,2019,8375.9
+United States of America,Rice,Production,t,2019,8396180.0
+United States of America,Tomatoes,Area harvested,ha,2019,110763.0
+United States of America,Tomatoes,Yield,kg/ha,2019,98038.4
+United States of America,Tomatoes,Production,t,2019,10858982.0
+United States of America,Wheat,Area harvested,ha,2019,15132980.0
+United States of America,Wheat,Yield,kg/ha,2019,3474.6
+United States of America,Wheat,Production,t,2019,52580890.0
+Argentina,Bananas,Area harvested,ha,2020,8421.0
+Argentina,Bananas,Yield,kg/ha,2020,21005.9
+Argentina,Bananas,Production,t,2020,176890.01
+Argentina,Maize (corn),Area harvested,ha,2020,7730506.0
+Argentina,Maize (corn),Yield,kg/ha,2020,7553.9
+Argentina,Maize (corn),Production,t,2020,58395811.0
+Argentina,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2020,19489.0
+Argentina,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2020,34240.7
+Argentina,"Onions and shallots, dry (excluding dehydrated)",Production,t,2020,667308.07
+Argentina,Potatoes,Area harvested,ha,2020,79940.0
+Argentina,Potatoes,Yield,kg/ha,2020,36077.1
+Argentina,Potatoes,Production,t,2020,2884000.0
+Argentina,Rice,Area harvested,ha,2020,185300.0
+Argentina,Rice,Yield,kg/ha,2020,6599.6
+Argentina,Rice,Production,t,2020,1222910.0
+Argentina,Tomatoes,Area harvested,ha,2020,17935.0
+Argentina,Tomatoes,Yield,kg/ha,2020,68079.2
+Argentina,Tomatoes,Production,t,2020,1221000.0
+Argentina,Wheat,Area harvested,ha,2020,6394102.0
+Argentina,Wheat,Yield,kg/ha,2020,2759.5
+Argentina,Wheat,Production,t,2020,17644277.0
+Brazil,Bananas,Area harvested,ha,2020,451874.0
+Brazil,Bananas,Yield,kg/ha,2020,14591.3
+Brazil,Bananas,Production,t,2020,6593437.0
+Brazil,Maize (corn),Area harvested,ha,2020,18258981.0
+Brazil,Maize (corn),Yield,kg/ha,2020,5695.3
+Brazil,Maize (corn),Production,t,2020,103990935.0
+Brazil,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2020,47487.0
+Brazil,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2020,31579.5
+Brazil,"Onions and shallots, dry (excluding dehydrated)",Production,t,2020,1499618.0
+Brazil,Potatoes,Area harvested,ha,2020,117253.0
+Brazil,Potatoes,Yield,kg/ha,2020,32007.7
+Brazil,Potatoes,Production,t,2020,3752999.0
+Brazil,Rice,Area harvested,ha,2020,1677705.0
+Brazil,Rice,Yield,kg/ha,2020,6610.8
+Brazil,Rice,Production,t,2020,11091011.0
+Brazil,Tomatoes,Area harvested,ha,2020,52006.0
+Brazil,Tomatoes,Yield,kg/ha,2020,72243.2
+Brazil,Tomatoes,Production,t,2020,3757078.0
+Brazil,Wheat,Area harvested,ha,2020,2432603.0
+Brazil,Wheat,Yield,kg/ha,2020,2607.9
+Brazil,Wheat,Production,t,2020,6344079.0
+China,Bananas,Area harvested,ha,2020,342208.0
+China,Bananas,Yield,kg/ha,2020,34694.1
+China,Bananas,Production,t,2020,11872600.0
+China,Maize (corn),Area harvested,ha,2020,41292000.0
+China,Maize (corn),Yield,kg/ha,2020,6317.8
+China,Maize (corn),Production,t,2020,260876476.33
+China,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2020,1104490.0
+China,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2020,22057.2
+China,"Onions and shallots, dry (excluding dehydrated)",Production,t,2020,24361911.96
+China,Potatoes,Area harvested,ha,2020,4675654.0
+China,Potatoes,Yield,kg/ha,2020,19858.8
+China,Potatoes,Production,t,2020,92852722.05
+China,Rice,Area harvested,ha,2020,30341784.0
+China,Rice,Yield,kg/ha,2020,7040.2
+China,Rice,Production,t,2020,213610729.0
+China,Tomatoes,Area harvested,ha,2020,1106605.0
+China,Tomatoes,Yield,kg/ha,2020,55181.0
+China,Tomatoes,Production,t,2020,61063576.55
+China,Wheat,Area harvested,ha,2020,23383000.0
+China,Wheat,Yield,kg/ha,2020,5741.6
+China,Wheat,Production,t,2020,134256000.0
+India,Bananas,Area harvested,ha,2020,897000.0
+India,Bananas,Yield,kg/ha,2020,36340.0
+India,Bananas,Production,t,2020,32597000.0
+India,Maize (corn),Area harvested,ha,2020,9771598.0
+India,Maize (corn),Yield,kg/ha,2020,3161.4
+India,Maize (corn),Production,t,2020,30891725.28
+India,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2020,1431000.0
+India,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2020,18232.7
+India,"Onions and shallots, dry (excluding dehydrated)",Production,t,2020,26091000.0
+India,Potatoes,Area harvested,ha,2020,2051000.0
+India,Potatoes,Yield,kg/ha,2020,23677.2
+India,Potatoes,Production,t,2020,48562000.0
+India,Rice,Area harvested,ha,2020,45007310.0
+India,Rice,Yield,kg/ha,2020,4059.4
+India,Rice,Production,t,2020,182702924.12
+India,Tomatoes,Area harvested,ha,2020,818000.0
+India,Tomatoes,Yield,kg/ha,2020,25122.2
+India,Tomatoes,Production,t,2020,20550000.0
+India,Wheat,Area harvested,ha,2020,31357020.0
+India,Wheat,Yield,kg/ha,2020,3439.8
+India,Wheat,Production,t,2020,107860510.0
+United States of America,Bananas,Area harvested,ha,2020,339.0
+United States of America,Bananas,Yield,kg/ha,2020,10262.2
+United States of America,Bananas,Production,t,2020,3474.11
+United States of America,Maize (corn),Area harvested,ha,2020,33311250.0
+United States of America,Maize (corn),Yield,kg/ha,2020,10760.5
+United States of America,Maize (corn),Production,t,2020,358447310.0
+United States of America,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2020,53316.0
+United States of America,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2020,62898.6
+United States of America,"Onions and shallots, dry (excluding dehydrated)",Production,t,2020,3353500.0
+United States of America,Potatoes,Area harvested,ha,2020,368960.0
+United States of America,Potatoes,Yield,kg/ha,2020,51636.5
+United States of America,Potatoes,Production,t,2020,19051790.0
+United States of America,Rice,Area harvested,ha,2020,1208400.0
+United States of America,Rice,Yield,kg/ha,2020,8540.1
+United States of America,Rice,Production,t,2020,10319860.0
+United States of America,Tomatoes,Area harvested,ha,2020,110440.0
+United States of America,Tomatoes,Yield,kg/ha,2020,99050.2
+United States of America,Tomatoes,Production,t,2020,10939109.0
+United States of America,Wheat,Area harvested,ha,2020,14888140.0
+United States of America,Wheat,Yield,kg/ha,2020,3341.7
+United States of America,Wheat,Production,t,2020,49751180.0
+Argentina,Bananas,Area harvested,ha,2021,8433.0
+Argentina,Bananas,Yield,kg/ha,2021,20990.9
+Argentina,Bananas,Production,t,2021,177009.47
+Argentina,Maize (corn),Area harvested,ha,2021,8146596.0
+Argentina,Maize (corn),Yield,kg/ha,2021,7429.6
+Argentina,Maize (corn),Production,t,2021,60525805.0
+Argentina,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2021,16000.0
+Argentina,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2021,37500.0
+Argentina,"Onions and shallots, dry (excluding dehydrated)",Production,t,2021,600000.0
+Argentina,Potatoes,Area harvested,ha,2021,86222.0
+Argentina,Potatoes,Yield,kg/ha,2021,34790.9
+Argentina,Potatoes,Production,t,2021,2999743.98
+Argentina,Rice,Area harvested,ha,2021,199993.0
+Argentina,Rice,Yield,kg/ha,2021,7266.2
+Argentina,Rice,Production,t,2021,1453187.0
+Argentina,Tomatoes,Area harvested,ha,2021,19131.0
+Argentina,Tomatoes,Yield,kg/ha,2021,71193.4
+Argentina,Tomatoes,Production,t,2021,1362000.0
+Argentina,Wheat,Area harvested,ha,2021,6548477.0
+Argentina,Wheat,Yield,kg/ha,2021,3382.5
+Argentina,Wheat,Production,t,2021,22150287.0
+Brazil,Bananas,Area harvested,ha,2021,453305.0
+Brazil,Bananas,Yield,kg/ha,2021,15008.3
+Brazil,Bananas,Production,t,2021,6803350.0
+Brazil,Maize (corn),Area harvested,ha,2021,18984300.0
+Brazil,Maize (corn),Yield,kg/ha,2021,4649.7
+Brazil,Maize (corn),Production,t,2021,88272116.0
+Brazil,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2021,49024.0
+Brazil,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2021,33420.6
+Brazil,"Onions and shallots, dry (excluding dehydrated)",Production,t,2021,1638410.0
+Brazil,Potatoes,Area harvested,ha,2021,116422.0
+Brazil,Potatoes,Yield,kg/ha,2021,33099.1
+Brazil,Potatoes,Production,t,2021,3853464.0
+Brazil,Rice,Area harvested,ha,2021,1689190.0
+Brazil,Rice,Yield,kg/ha,2021,6903.1
+Brazil,Rice,Production,t,2021,11660605.0
+Brazil,Tomatoes,Area harvested,ha,2021,51908.0
+Brazil,Tomatoes,Yield,kg/ha,2021,70880.3
+Brazil,Tomatoes,Production,t,2021,3679256.0
+Brazil,Wheat,Area harvested,ha,2021,2752664.0
+Brazil,Wheat,Yield,kg/ha,2021,2862.1
+Brazil,Wheat,Production,t,2021,7878413.0
+China,Bananas,Area harvested,ha,2021,340903.0
+China,Bananas,Yield,kg/ha,2021,35380.6
+China,Bananas,Production,t,2021,12061344.0
+China,Maize (corn),Area harvested,ha,2021,43355859.0
+China,Maize (corn),Yield,kg/ha,2021,6291.2
+China,Maize (corn),Production,t,2021,272762124.0
+China,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2021,1101020.0
+China,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2021,22029.0
+China,"Onions and shallots, dry (excluding dehydrated)",Production,t,2021,24254320.83
+China,Potatoes,Area harvested,ha,2021,4635238.0
+China,Potatoes,Yield,kg/ha,2021,20368.4
+China,Potatoes,Production,t,2021,94412175.0
+China,Rice,Area harvested,ha,2021,30145222.0
+China,Rice,Yield,kg/ha,2021,7112.4
+China,Rice,Production,t,2021,214403870.0
+China,Tomatoes,Area harvested,ha,2021,1091012.0
+China,Tomatoes,Yield,kg/ha,2021,56537.7
+China,Tomatoes,Production,t,2021,61683304.72
+China,Wheat,Area harvested,ha,2021,23570400.0
+China,Wheat,Yield,kg/ha,2021,5810.2
+China,Wheat,Production,t,2021,136949000.0
+India,Bananas,Area harvested,ha,2021,924000.0
+India,Bananas,Yield,kg/ha,2021,35781.4
+India,Bananas,Production,t,2021,33062000.0
+India,Maize (corn),Area harvested,ha,2021,9921097.0
+India,Maize (corn),Yield,kg/ha,2021,3303.3
+India,Maize (corn),Production,t,2021,32772407.24
+India,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2021,1624000.0
+India,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2021,16404.6
+India,"Onions and shallots, dry (excluding dehydrated)",Production,t,2021,26641000.0
+India,Potatoes,Area harvested,ha,2021,2248000.0
+India,Potatoes,Yield,kg/ha,2021,24123.7
+India,Potatoes,Production,t,2021,54230000.0
+India,Rice,Area harvested,ha,2021,46449121.0
+India,Rice,Yield,kg/ha,2021,4203.3
+India,Rice,Production,t,2021,195241449.38
+India,Tomatoes,Area harvested,ha,2021,845000.0
+India,Tomatoes,Yield,kg/ha,2021,25066.3
+India,Tomatoes,Production,t,2021,21181000.0
+India,Wheat,Area harvested,ha,2021,31125160.0
+India,Wheat,Yield,kg/ha,2021,3520.8
+India,Wheat,Production,t,2021,109586500.0
+United States of America,Bananas,Area harvested,ha,2021,328.0
+United States of America,Bananas,Yield,kg/ha,2021,11036.9
+United States of America,Bananas,Production,t,2021,3625.48
+United States of America,Maize (corn),Area harvested,ha,2021,34393800.0
+United States of America,Maize (corn),Yield,kg/ha,2021,11091.2
+United States of America,Maize (corn),Production,t,2021,381469380.0
+United States of America,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2021,58154.0
+United States of America,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2021,56661.6
+United States of America,"Onions and shallots, dry (excluding dehydrated)",Production,t,2021,3295100.0
+United States of America,Potatoes,Area harvested,ha,2021,376200.0
+United States of America,Potatoes,Yield,kg/ha,2021,49752.8
+United States of America,Potatoes,Production,t,2021,18717000.0
+United States of America,Rice,Area harvested,ha,2021,1002820.0
+United States of America,Rice,Yield,kg/ha,2021,8641.6
+United States of America,Rice,Production,t,2021,8665970.0
+United States of America,Tomatoes,Area harvested,ha,2021,112180.0
+United States of America,Tomatoes,Yield,kg/ha,2021,93115.7
+United States of America,Tomatoes,Production,t,2021,10445714.0
+United States of America,Wheat,Area harvested,ha,2021,15032210.0
+United States of America,Wheat,Yield,kg/ha,2021,2980.5
+United States of America,Wheat,Production,t,2021,44803690.0
+Argentina,Bananas,Area harvested,ha,2022,8437.0
+Argentina,Bananas,Yield,kg/ha,2022,20945.2
+Argentina,Bananas,Production,t,2022,176709.92
+Argentina,Maize (corn),Area harvested,ha,2022,8768441.0
+Argentina,Maize (corn),Yield,kg/ha,2022,6732.9
+Argentina,Maize (corn),Production,t,2022,59037179.0
+Argentina,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2022,16764.0
+Argentina,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2022,38775.1
+Argentina,"Onions and shallots, dry (excluding dehydrated)",Production,t,2022,650018.25
+Argentina,Potatoes,Area harvested,ha,2022,64306.0
+Argentina,Potatoes,Yield,kg/ha,2022,35131.1
+Argentina,Potatoes,Production,t,2022,2259130.89
+Argentina,Rice,Area harvested,ha,2022,186070.0
+Argentina,Rice,Yield,kg/ha,2022,6569.7
+Argentina,Rice,Production,t,2022,1222426.0
+Argentina,Tomatoes,Area harvested,ha,2022,19445.0
+Argentina,Tomatoes,Yield,kg/ha,2022,71638.0
+Argentina,Tomatoes,Production,t,2022,1393000.0
+Argentina,Wheat,Area harvested,ha,2022,5488728.0
+Argentina,Wheat,Yield,kg/ha,2022,2287.6
+Argentina,Wheat,Production,t,2022,12555860.0
+Brazil,Bananas,Area harvested,ha,2022,458489.0
+Brazil,Bananas,Yield,kg/ha,2022,15100.0
+Brazil,Bananas,Production,t,2022,6923179.0
+Brazil,Maize (corn),Area harvested,ha,2022,21066601.0
+Brazil,Maize (corn),Yield,kg/ha,2022,5209.3
+Brazil,Maize (corn),Production,t,2022,109741957.0
+Brazil,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2022,49135.0
+Brazil,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2022,33832.7
+Brazil,"Onions and shallots, dry (excluding dehydrated)",Production,t,2022,1662368.0
+Brazil,Potatoes,Area harvested,ha,2022,118713.0
+Brazil,Potatoes,Yield,kg/ha,2022,33072.0
+Brazil,Potatoes,Production,t,2022,3926076.0
+Brazil,Rice,Area harvested,ha,2022,1622990.0
+Brazil,Rice,Yield,kg/ha,2022,6638.4
+Brazil,Rice,Production,t,2022,10773990.0
+Brazil,Tomatoes,Area harvested,ha,2022,54341.0
+Brazil,Tomatoes,Yield,kg/ha,2022,70274.5
+Brazil,Tomatoes,Production,t,2022,3818784.0
+Brazil,Wheat,Area harvested,ha,2022,3167112.0
+Brazil,Wheat,Yield,kg/ha,2022,3265.8
+Brazil,Wheat,Production,t,2022,10343182.0
+China,Bananas,Area harvested,ha,2022,341466.0
+China,Bananas,Yield,kg/ha,2022,35518.3
+China,Bananas,Production,t,2022,12128280.0
+China,Maize (corn),Area harvested,ha,2022,43105153.0
+China,Maize (corn),Yield,kg/ha,2022,6436.1
+China,Maize (corn),Production,t,2022,277430136.0
+China,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2022,1101855.0
+China,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2022,22030.8
+China,"Onions and shallots, dry (excluding dehydrated)",Production,t,2022,24274771.72
+China,Potatoes,Area harvested,ha,2022,4537542.0
+China,Potatoes,Yield,kg/ha,2022,20354.7
+China,Potatoes,Production,t,2022,92360428.0
+China,Rice,Area harvested,ha,2022,29688701.0
+China,Rice,Yield,kg/ha,2022,7075.8
+China,Rice,Production,t,2022,210070577.0
+China,Tomatoes,Area harvested,ha,2022,1095992.0
+China,Tomatoes,Yield,kg/ha,2022,56478.7
+China,Tomatoes,Production,t,2022,61900169.68
+China,Wheat,Area harvested,ha,2022,23522000.0
+China,Wheat,Yield,kg/ha,2022,5855.2
+China,Wheat,Production,t,2022,137726000.0
+India,Bananas,Area harvested,ha,2022,963000.0
+India,Bananas,Yield,kg/ha,2022,35854.6
+India,Bananas,Production,t,2022,34528000.0
+India,Maize (corn),Area harvested,ha,2022,10226318.0
+India,Maize (corn),Yield,kg/ha,2022,3395.4
+India,Maize (corn),Production,t,2022,34722657.26
+India,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2022,1941000.0
+India,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2022,16325.1
+India,"Onions and shallots, dry (excluding dehydrated)",Production,t,2022,31687000.0
+India,Potatoes,Area harvested,ha,2022,2226000.0
+India,Potatoes,Yield,kg/ha,2022,25236.3
+India,Potatoes,Production,t,2022,56176000.0
+India,Rice,Area harvested,ha,2022,45643151.0
+India,Rice,Yield,kg/ha,2022,4238.8
+India,Rice,Production,t,2022,193473289.35
+India,Tomatoes,Area harvested,ha,2022,843000.0
+India,Tomatoes,Yield,kg/ha,2022,24548.0
+India,Tomatoes,Production,t,2022,20694000.0
+India,Wheat,Area harvested,ha,2022,30458530.0
+India,Wheat,Yield,kg/ha,2022,3537.3
+India,Wheat,Production,t,2022,107742070.0
+United States of America,Bananas,Area harvested,ha,2022,338.0
+United States of America,Bananas,Yield,kg/ha,2022,10391.0
+United States of America,Bananas,Production,t,2022,3517.31
+United States of America,Maize (corn),Area harvested,ha,2022,31851130.0
+United States of America,Maize (corn),Yield,kg/ha,2022,10886.3
+United States of America,Maize (corn),Production,t,2022,346739460.0
+United States of America,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2022,54633.0
+United States of America,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2022,58176.7
+United States of America,"Onions and shallots, dry (excluding dehydrated)",Production,t,2022,3178368.0
+United States of America,Potatoes,Area harvested,ha,2022,371590.0
+United States of America,Potatoes,Yield,kg/ha,2022,49077.9
+United States of America,Potatoes,Production,t,2022,18236860.0
+United States of America,Rice,Area harvested,ha,2022,876960.0
+United States of America,Rice,Yield,kg/ha,2022,8277.8
+United States of America,Rice,Production,t,2022,7259340.0
+United States of America,Tomatoes,Area harvested,ha,2022,110076.0
+United States of America,Tomatoes,Yield,kg/ha,2022,92975.0
+United States of America,Tomatoes,Production,t,2022,10234317.0
+United States of America,Wheat,Area harvested,ha,2022,14360420.0
+United States of America,Wheat,Yield,kg/ha,2022,3126.5
+United States of America,Wheat,Production,t,2022,44897830.0
+Argentina,Bananas,Area harvested,ha,2023,8443.0
+Argentina,Bananas,Yield,kg/ha,2023,20951.2
+Argentina,Bananas,Production,t,2023,176895.88
+Argentina,Maize (corn),Area harvested,ha,2023,8104641.0
+Argentina,Maize (corn),Yield,kg/ha,2023,5109.4
+Argentina,Maize (corn),Production,t,2023,41409448.0
+Argentina,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2023,19857.0
+Argentina,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2023,34644.0
+Argentina,"Onions and shallots, dry (excluding dehydrated)",Production,t,2023,687924.04
+Argentina,Potatoes,Area harvested,ha,2023,60695.0
+Argentina,Potatoes,Yield,kg/ha,2023,35366.9
+Argentina,Potatoes,Production,t,2023,2146599.08
+Argentina,Rice,Area harvested,ha,2023,173002.0
+Argentina,Rice,Yield,kg/ha,2023,6723.7
+Argentina,Rice,Production,t,2023,1163209.0
+Argentina,Tomatoes,Area harvested,ha,2023,19457.0
+Argentina,Tomatoes,Yield,kg/ha,2023,73307.6
+Argentina,Tomatoes,Production,t,2023,1426327.92
+Argentina,Wheat,Area harvested,ha,2023,5575352.0
+Argentina,Wheat,Yield,kg/ha,2023,2843.4
+Argentina,Wheat,Production,t,2023,15853154.0
+Brazil,Bananas,Area harvested,ha,2023,458795.0
+Brazil,Bananas,Yield,kg/ha,2023,15041.7
+Brazil,Bananas,Production,t,2023,6901079.0
+Brazil,Maize (corn),Area harvested,ha,2023,22315010.0
+Brazil,Maize (corn),Yield,kg/ha,2023,5913.0
+Brazil,Maize (corn),Production,t,2023,131949711.0
+Brazil,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2023,49358.0
+Brazil,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2023,33226.0
+Brazil,"Onions and shallots, dry (excluding dehydrated)",Production,t,2023,1639970.0
+Brazil,Potatoes,Area harvested,ha,2023,123455.0
+Brazil,Potatoes,Yield,kg/ha,2023,33929.0
+Brazil,Potatoes,Production,t,2023,4188704.0
+Brazil,Rice,Area harvested,ha,2023,1482748.0
+Brazil,Rice,Yield,kg/ha,2023,6936.9
+Brazil,Rice,Production,t,2023,10285663.0
+Brazil,Tomatoes,Area harvested,ha,2023,59010.0
+Brazil,Tomatoes,Yield,kg/ha,2023,70598.5
+Brazil,Tomatoes,Production,t,2023,4166017.0
+Brazil,Wheat,Area harvested,ha,2023,3330303.0
+Brazil,Wheat,Yield,kg/ha,2023,2321.2
+Brazil,Wheat,Production,t,2023,7730188.0
+China,Bananas,Area harvested,ha,2023,333128.0
+China,Bananas,Yield,kg/ha,2023,36130.7
+China,Bananas,Production,t,2023,12036162.0
+China,Maize (corn),Area harvested,ha,2023,44255930.0
+China,Maize (corn),Yield,kg/ha,2023,6531.7
+China,Maize (corn),Production,t,2023,289065681.0
+China,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2023,1102516.0
+China,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2023,22040.9
+China,"Onions and shallots, dry (excluding dehydrated)",Production,t,2023,24300391.27
+China,Potatoes,Area harvested,ha,2023,4574952.0
+China,Potatoes,Yield,kg/ha,2023,20435.6
+China,Potatoes,Production,t,2023,93492106.0
+China,Rice,Area harvested,ha,2023,29171513.0
+China,Rice,Yield,kg/ha,2023,7132.4
+China,Rice,Production,t,2023,208063574.0
+China,Tomatoes,Area harvested,ha,2023,1097452.0
+China,Tomatoes,Yield,kg/ha,2023,56072.0
+China,Tomatoes,Production,t,2023,61536249.05
+China,Wheat,Area harvested,ha,2023,23629200.0
+China,Wheat,Yield,kg/ha,2023,5780.7
+China,Wheat,Production,t,2023,136594100.0
+India,Bananas,Area harvested,ha,2023,994000.0
+India,Bananas,Yield,kg/ha,2023,36835.0
+India,Bananas,Production,t,2023,36614000.0
+India,Maize (corn),Area harvested,ha,2023,11019656.0
+India,Maize (corn),Yield,kg/ha,2023,3326.5
+India,Maize (corn),Production,t,2023,36656692.78
+India,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2023,1740000.0
+India,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2023,17360.9
+India,"Onions and shallots, dry (excluding dehydrated)",Production,t,2023,30208000.0
+India,Potatoes,Area harvested,ha,2023,2332000.0
+India,Potatoes,Yield,kg/ha,2023,25789.9
+India,Potatoes,Production,t,2023,60142000.0
+India,Rice,Area harvested,ha,2023,48163285.0
+India,Rice,Yield,kg/ha,2023,4313.5
+India,Rice,Production,t,2023,207753551.26
+India,Tomatoes,Area harvested,ha,2023,849000.0
+India,Tomatoes,Yield,kg/ha,2023,24057.7
+India,Tomatoes,Production,t,2023,20425000.0
+India,Wheat,Area harvested,ha,2023,31400716.0
+India,Wheat,Yield,kg/ha,2023,3520.7
+India,Wheat,Production,t,2023,110553675.31
+United States of America,Bananas,Area harvested,ha,2023,335.0
+United States of America,Bananas,Yield,kg/ha,2023,10558.6
+United States of America,Bananas,Production,t,2023,3538.97
+United States of America,Maize (corn),Area harvested,ha,2023,35010950.0
+United States of America,Maize (corn),Yield,kg/ha,2023,11130.6
+United States of America,Maize (corn),Production,t,2023,389694460.0
+United States of America,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2023,54269.0
+United States of America,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2023,61480.2
+United States of America,"Onions and shallots, dry (excluding dehydrated)",Production,t,2023,3336468.0
+United States of America,Potatoes,Area harvested,ha,2023,388580.0
+United States of America,Potatoes,Yield,kg/ha,2023,51449.1
+United States of America,Potatoes,Production,t,2023,19992090.0
+United States of America,Rice,Area harvested,ha,2023,1154990.0
+United States of America,Rice,Yield,kg/ha,2023,8572.8
+United States of America,Rice,Production,t,2023,9901510.0
+United States of America,Tomatoes,Area harvested,ha,2023,121326.0
+United States of America,Tomatoes,Yield,kg/ha,2023,101889.3
+United States of America,Tomatoes,Production,t,2023,12361824.0
+United States of America,Wheat,Area harvested,ha,2023,15083610.0
+United States of America,Wheat,Yield,kg/ha,2023,3269.4
+United States of America,Wheat,Production,t,2023,49313930.0
+Argentina,Bananas,Area harvested,ha,2024,8450.0
+Argentina,Bananas,Yield,kg/ha,2024,20957.2
+Argentina,Bananas,Production,t,2024,177081.85
+Argentina,Maize (corn),Area harvested,ha,2024,8736712.0
+Argentina,Maize (corn),Yield,kg/ha,2024,6580.8
+Argentina,Maize (corn),Production,t,2024,57494500.0
+Argentina,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2024,19357.0
+Argentina,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2024,35255.5
+Argentina,"Onions and shallots, dry (excluding dehydrated)",Production,t,2024,682423.81
+Argentina,Potatoes,Area harvested,ha,2024,59019.0
+Argentina,Potatoes,Yield,kg/ha,2024,35777.5
+Argentina,Potatoes,Production,t,2024,2111561.21
+Argentina,Rice,Area harvested,ha,2024,190950.0
+Argentina,Rice,Yield,kg/ha,2024,6623.6
+Argentina,Rice,Production,t,2024,1264770.0
+Argentina,Tomatoes,Area harvested,ha,2024,18703.0
+Argentina,Tomatoes,Yield,kg/ha,2024,74399.6
+Argentina,Tomatoes,Production,t,2024,1391495.56
+Argentina,Wheat,Area harvested,ha,2024,6341303.0
+Argentina,Wheat,Yield,kg/ha,2024,2919.0
+Argentina,Wheat,Production,t,2024,18510280.0
+Brazil,Bananas,Area harvested,ha,2024,469989.0
+Brazil,Bananas,Yield,kg/ha,2024,14992.6
+Brazil,Bananas,Production,t,2024,7046345.0
+Brazil,Maize (corn),Area harvested,ha,2024,21186816.0
+Brazil,Maize (corn),Yield,kg/ha,2024,5425.7
+Brazil,Maize (corn),Production,t,2024,114953303.0
+Brazil,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2024,49431.0
+Brazil,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2024,33964.6
+Brazil,"Onions and shallots, dry (excluding dehydrated)",Production,t,2024,1678902.0
+Brazil,Potatoes,Area harvested,ha,2024,124818.0
+Brazil,Potatoes,Yield,kg/ha,2024,33520.3
+Brazil,Potatoes,Production,t,2024,4183933.0
+Brazil,Rice,Area harvested,ha,2024,1586100.0
+Brazil,Rice,Yield,kg/ha,2024,6728.1
+Brazil,Rice,Production,t,2024,10671490.0
+Brazil,Tomatoes,Area harvested,ha,2024,60576.0
+Brazil,Tomatoes,Yield,kg/ha,2024,72759.9
+Brazil,Tomatoes,Production,t,2024,4407502.0
+Brazil,Wheat,Area harvested,ha,2024,2921518.0
+Brazil,Wheat,Yield,kg/ha,2024,2612.7
+Brazil,Wheat,Production,t,2024,7633178.0
+China,Bananas,Area harvested,ha,2024,325500.0
+China,Bananas,Yield,kg/ha,2024,37176.9
+China,Bananas,Production,t,2024,12101090.23
+China,Maize (corn),Area harvested,ha,2024,44777349.0
+China,Maize (corn),Yield,kg/ha,2024,6591.3
+China,Maize (corn),Production,t,2024,295140069.93
+China,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2024,1101906.0
+China,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2024,22038.2
+China,"Onions and shallots, dry (excluding dehydrated)",Production,t,2024,24284075.08
+China,Potatoes,Area harvested,ha,2024,4559701.0
+China,Potatoes,Yield,kg/ha,2024,20805.9
+China,Potatoes,Production,t,2024,94868769.0
+China,Rice,Area harvested,ha,2024,29256900.0
+China,Rice,Yield,kg/ha,2024,7149.5
+China,Rice,Production,t,2024,209173000.0
+China,Tomatoes,Area harvested,ha,2024,1094674.0
+China,Tomatoes,Yield,kg/ha,2024,56364.1
+China,Tomatoes,Production,t,2024,61700323.16
+China,Wheat,Area harvested,ha,2024,23589400.0
+China,Wheat,Yield,kg/ha,2024,5939.3
+China,Wheat,Production,t,2024,140105000.0
+India,Bananas,Area harvested,ha,2024,948469.0
+India,Bananas,Yield,kg/ha,2024,39658.0
+India,Bananas,Production,t,2024,37614362.0
+India,Maize (corn),Area harvested,ha,2024,11349065.0
+India,Maize (corn),Yield,kg/ha,2024,3544.8
+India,Maize (corn),Production,t,2024,40230572.74
+India,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2024,1540642.0
+India,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2024,15751.0
+India,"Onions and shallots, dry (excluding dehydrated)",Production,t,2024,24266712.0
+India,Potatoes,Area harvested,ha,2024,2322229.0
+India,Potatoes,Yield,kg/ha,2024,24568.4
+India,Potatoes,Production,t,2024,57053344.0
+India,Rice,Area harvested,ha,2024,50511930.0
+India,Rice,Yield,kg/ha,2024,4313.2
+India,Rice,Production,t,2024,217867864.16
+India,Tomatoes,Area harvested,ha,2024,853993.0
+India,Tomatoes,Yield,kg/ha,2024,24968.8
+India,Tomatoes,Production,t,2024,21323223.0
+India,Wheat,Area harvested,ha,2024,31832884.0
+India,Wheat,Yield,kg/ha,2024,3559.0
+India,Wheat,Production,t,2024,113292368.0
+United States of America,Bananas,Area harvested,ha,2024,334.0
+United States of America,Bananas,Yield,kg/ha,2024,10658.7
+United States of America,Bananas,Production,t,2024,3560.59
+United States of America,Maize (corn),Area harvested,ha,2024,33547180.0
+United States of America,Maize (corn),Yield,kg/ha,2024,11256.8
+United States of America,Maize (corn),Production,t,2024,377632690.0
+United States of America,"Onions and shallots, dry (excluding dehydrated)",Area harvested,ha,2024,54593.0
+United States of America,"Onions and shallots, dry (excluding dehydrated)",Yield,kg/ha,2024,64092.7
+United States of America,"Onions and shallots, dry (excluding dehydrated)",Production,t,2024,3499013.0
+United States of America,Potatoes,Area harvested,ha,2024,374500.0
+United States of America,Potatoes,Yield,kg/ha,2024,50899.5
+United States of America,Potatoes,Production,t,2024,19061860.0
+United States of America,Rice,Area harvested,ha,2024,1160250.0
+United States of America,Rice,Yield,kg/ha,2024,8684.1
+United States of America,Rice,Production,t,2024,10075780.0
+United States of America,Tomatoes,Area harvested,ha,2024,105988.0
+United States of America,Tomatoes,Yield,kg/ha,2024,100799.7
+United States of America,Tomatoes,Production,t,2024,10683555.0
+United States of America,Wheat,Area harvested,ha,2024,15568020.0
+United States of America,Wheat,Yield,kg/ha,2024,3446.2
+United States of America,Wheat,Production,t,2024,53650020.0
